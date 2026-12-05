@@ -41,7 +41,7 @@ public static class Day03Part2
                         if (treesAsChar[q][p] == '.')
                             continue;
                         int distanceToRight = p - k;
-                        int distanceDown = q - i;
+                        int distanceDown = q - i; 
 
                         //note:
                         //      p = second tree x pos
