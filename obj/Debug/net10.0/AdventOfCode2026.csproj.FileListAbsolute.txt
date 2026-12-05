@@ -1,0 +1,14 @@
+D:\Github\AdventOfCode2026\obj\Debug\net10.0\AdventOfCode2026.GeneratedMSBuildEditorConfig.editorconfig
+D:\Github\AdventOfCode2026\obj\Debug\net10.0\AdventOfCode2026.AssemblyInfoInputs.cache
+D:\Github\AdventOfCode2026\obj\Debug\net10.0\AdventOfCode2026.AssemblyInfo.cs
+D:\Github\AdventOfCode2026\obj\Debug\net10.0\AdventOfCode2026.csproj.CoreCompileInputs.cache
+D:\Github\AdventOfCode2026\bin\Debug\net10.0\AdventOfCode2026.exe
+D:\Github\AdventOfCode2026\bin\Debug\net10.0\AdventOfCode2026.deps.json
+D:\Github\AdventOfCode2026\bin\Debug\net10.0\AdventOfCode2026.runtimeconfig.json
+D:\Github\AdventOfCode2026\bin\Debug\net10.0\AdventOfCode2026.dll
+D:\Github\AdventOfCode2026\bin\Debug\net10.0\AdventOfCode2026.pdb
+D:\Github\AdventOfCode2026\obj\Debug\net10.0\AdventOfCode2026.dll
+D:\Github\AdventOfCode2026\obj\Debug\net10.0\refint\AdventOfCode2026.dll
+D:\Github\AdventOfCode2026\obj\Debug\net10.0\AdventOfCode2026.pdb
+D:\Github\AdventOfCode2026\obj\Debug\net10.0\AdventOfCode2026.genruntimeconfig.cache
+D:\Github\AdventOfCode2026\obj\Debug\net10.0\ref\AdventOfCode2026.dll
