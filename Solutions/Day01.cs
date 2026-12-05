@@ -17,7 +17,7 @@ public static class Day01
         //now all the numbers are sorted
         int currentNumber = sortedNumbers[0];
         int currentAmount = 0;
-        int currentHighestAmount = 99;
+        int currentHighestAmount = 0;
 
         int numberOne = 0;
         int numberTwo = 0;
@@ -31,7 +31,7 @@ public static class Day01
             }
             else
             {
-                if (currentAmount < currentHighestAmount)
+                if (currentAmount > currentHighestAmount)
                 {
                     numberOne = currentNumber;
                     currentHighestAmount = currentAmount;
@@ -42,7 +42,7 @@ public static class Day01
             }
         }
 
-        currentHighestAmount = 99;
+        currentHighestAmount = 0;
 
 
         for (int i = 0; i < sortedNumbers.Length; i++)
@@ -53,7 +53,7 @@ public static class Day01
             }
             else
             {
-                if (currentAmount < currentHighestAmount && currentNumber != numberOne) 
+                if (currentAmount > currentHighestAmount && currentNumber != numberOne) 
                 { 
                     numberTwo = currentNumber;
                     currentHighestAmount = currentAmount;
@@ -63,7 +63,7 @@ public static class Day01
                 currentNumber = sortedNumbers[i];
             }
         }
-        currentHighestAmount = 99;
+        currentHighestAmount = 0;
 
         for (int i = 0; i < sortedNumbers.Length; i++)
         {
@@ -73,7 +73,7 @@ public static class Day01
             }
             else
             {
-                if (currentAmount < currentHighestAmount && currentNumber != numberOne && currentNumber != numberTwo)
+                if (currentAmount > currentHighestAmount && currentNumber != numberOne && currentNumber != numberTwo)
                 {
                     numberThree = currentNumber;
                     currentHighestAmount = currentAmount;
